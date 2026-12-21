@@ -44,7 +44,8 @@
     "fastify": ">=4"
   },
   "devDependencies": {
-    "vitest": "catalog:"
+    "vitest": "catalog:",
+    "@types/node": "catalog:"
   },
   "homepage": "https://github.com/IndravaPosting/indrava-fastify#readme",
   "repository": {
