@@ -1,0 +1,59 @@
+{
+  "name": "@indrava/fastify",
+  "version": "0.1.0",
+  "description": "Receive Indrava webhooks and code provider calls in fastify: raw body, signature check, replay refusal, handlers by event type.",
+  "license": "MIT",
+  "keywords": [
+    "indrava",
+    "webhooks",
+    "fastify"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      }
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc",
+    "test": "vitest run",
+    "build": "tsc -p tsconfig.build.json",
+    "prepublishOnly": "pnpm build"
+  },
+  "dependencies": {
+    "@indrava/sdk": "0.4.0"
+  },
+  "peerDependencies": {
+    "fastify": ">=4"
+  },
+  "devDependencies": {
+    "vitest": "catalog:"
+  },
+  "homepage": "https://github.com/IndravaPosting/indrava-fastify#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IndravaPosting/indrava-fastify.git"
+  },
+  "bugs": {
+    "url": "https://github.com/IndravaPosting/indrava-fastify/issues"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts"
+}
